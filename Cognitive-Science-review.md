@@ -1,11 +1,11 @@
 ## Merged critiques
 
-* No clear *prediction → result* path. So properly introduce *dynamical systems*, *cultural attractors*, *representation transformation process*, *in vivo/in vitro*, make predictions and relate them to more literature.
-* Missing literature to relate to: sentence recall (Potter & Lombardi), false memories (Deese), subjective organization (Tulving, Zaromb), working memory and attention (Jefferies), iterated learning (Kirby).
-* Messy feature selection: missing features (POS, phonological density, semantic similarity, features relative to sentence), and missing all-feature regression.
-* Results are based on several arbitrary decisions (feature selection, types of quotes, rules in substitution detection, binning, spam-filter). Convince the reader that differences in those choices don't change the results (i.e. no butterfly effect, slightly different choice → very different result).
-* Our claim on the "contractile" process needs demonstration; our evidence only lends to a hypothesis.
-* Suspicion of bias from single-substitution.
+* No clear *prediction → result* path. So properly introduce *dynamical systems*, *cultural attractors*, *representation transformation process*, *in vivo/in vitro*, make predictions and relate them to more literature. [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14).
+* Missing literature to relate to: sentence recall (Potter & Lombardi), false memories (Deese), subjective organization (Tulving, Zaromb), working memory and attention (Jefferies), iterated learning (Kirby). [#15](https://github.com/wehlutyk/brainscopypaste-paper/issues/15).
+* Messy feature selection: missing features (POS, phonological density, semantic similarity, features relative to sentence), and missing all-feature regression. [#16](https://github.com/wehlutyk/brainscopypaste-paper/issues/16).
+* Results are based on several arbitrary decisions (feature selection, types of quotes, rules in substitution detection, binning, spam-filter). Convince the reader that differences in those choices don't change the results (i.e. no butterfly effect, slightly different choice → very different result). [#17](https://github.com/wehlutyk/brainscopypaste-paper/issues/17).
+* Our claim on the "contractile" process needs demonstration; our evidence only lends to a hypothesis. [#18](https://github.com/wehlutyk/brainscopypaste-paper/issues/18).
+* Suspicion of bias from single-substitution. [#19](https://github.com/wehlutyk/brainscopypaste-paper/issues/19).
 
 ## Detailed critiques
 
