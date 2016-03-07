@@ -1,3 +1,5 @@
+Don't forget to put all changes in blue so that the reviewers can get a quick view of how much/what has changed.
+
 ## Merged critiques
 
 * No clear *prediction → result* path. So properly introduce *dynamical systems*, *cultural attractors*, *representation transformation process*, *in vivo/in vitro*, make predictions and relate them to more literature. [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14).
