@@ -32,7 +32,7 @@ Don't forget to put all changes in blue so that the reviewers can get a quick vi
 
 ### Reviewer #2
 
-* Missed literature on recall (Deese, Tuvling, Zaromb).
+* Missed literature on recall (Deese, Tulving, Zaromb).
 * No semantics:
   * No word-word semantic similarity measure
   * Flaw in Network variables on FA: most substitutions are on low-freq words, so less well measured in FA. Network semantic measures should be based on corpus analyses (i.e.?).
