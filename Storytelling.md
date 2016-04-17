@@ -1,3 +1,7 @@
+### 0 POS effects
+
+![POS susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-pos_susceptibilities.png)
+
 ### 1 Absolute fractile susceptibilities
 
 ![Global fractile susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-fractile_susceptibilities-absolute.png)
