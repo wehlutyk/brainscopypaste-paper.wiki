@@ -1,3 +1,4 @@
 Welcome to the brainscopypaste-paper wiki!
 
-The only interesting thing here is the summary of the [[Cognitive Science review]] after submission.
+* [[Cognitive Science review]] for v0.1
+* [[Storytelling]] for v0.2
