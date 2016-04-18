@@ -95,4 +95,4 @@ We look at this per-feature, concentrating only on the features we detail in the
 
 The effects across features all seem pretty coherent, in particular for features that we know correlate a lot.
 
-When rewriting parts of the paper we can articulate that with the existing literature (see issues for that).
+When rewriting parts of the paper we can articulate that with the existing literature (see issues [#18](https://github.com/wehlutyk/brainscopypaste-paper/issues/18) and [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14) for that).
