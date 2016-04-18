@@ -1,4 +1,4 @@
-### 0 POS effects
+### 1 POS effects
 
 ![POS susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-pos_susceptibilities.png)
 
@@ -13,22 +13,24 @@ Quick recap of categories (simplified from the [TreeTagger tag set](https://cour
 * `U`: interjection (*uuuhhhhh*)
 * `V`: verb
 
-Modulo confidence intervals, it seems that not much happens in this graph: conjunctions are less substituted and interjections are more substituted, but other than that the susceptibility to substitution stays between .13 and .17. **Note:** the quality of tagging could be hand-evaluated on a small sample.
+Modulo confidence intervals, it seems that not much happens in this graph: conjunctions are less substituted and interjections are more substituted, but other than that the susceptibility to substitution stays between .13 and .17.
 
-### 1 Absolute fractile susceptibilities
+**Note:** the quality of tagging could be hand-evaluated on a small sample.
+
+### 2 Absolute fractile susceptibilities
 
 ![Global fractile susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-fractile_susceptibilities-absolute.png)
 
-### 2 Absolute feature variations
+### 3 Absolute feature variations
 
 ![Absolute feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_variations-absolute.png)
 
-### 3 Sentence-relative fractile susceptibilities
+### 4 Sentence-relative fractile susceptibilities
 
 ![Sentence-relative fractile susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-fractile_susceptibilities-relative.png)
 
-### 4 Sentence-relative feature variations
+### 5 Sentence-relative feature variations
 
 ![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_variations-relative.png)
 
-### 5 Absolute-relative streamflows
+### 6 Absolute-relative streamflows
