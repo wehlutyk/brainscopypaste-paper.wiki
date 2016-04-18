@@ -90,3 +90,9 @@ We look at this per-feature, concentrating only on the features we detail in the
 * in sentence
   * lower and very high values are more susceptible
   * slight positive bias w.r.t. h0, not h00, except for low values (which are the words with many letters), and always below sentence median: *we go for words less dense than the sentence, but slightly above global average*
+
+## Concluding remarks
+
+The effects across features all seem pretty coherent, in particular for features that we know correlate a lot.
+
+When rewriting parts of the paper we can articulate that with the existing literature (see issues for that).
