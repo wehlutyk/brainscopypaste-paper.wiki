@@ -35,9 +35,9 @@ Modulo confidence intervals, it seems that not much happens in this graph: conju
 
 ![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_variations-relative.png)
 
-### 5 Absolute-relative streamflows
+### 5 Absolute-relative streamplots
 
-[todo]
+![Absolute-relative streamplots](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_streams.png)
 
 ## Actual storytelling
 
