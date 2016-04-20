@@ -41,7 +41,7 @@ Modulo confidence intervals, it seems that not much happens in this graph: conju
 
 ## Actual storytelling
 
-We look at this per-feature, concentrating only on the features we detail in the paper (the other features are highly correlated to one of these, and go in an annex):
+We look at this per-feature, concentrating only on the features we detail in the paper (the other features are highly correlated to one of these, and go in an annex). We look at the effect on absolute features, then relative features, then the combined streamplot which show the interaction of effects:
 
 **Frequency**
 * globally
@@ -50,6 +50,7 @@ We look at this per-feature, concentrating only on the features we detail in the
 * in sentence
   * low frequency words way more susceptible
   * same huge positive bias w.r.t. h0, slightly w.r.t. h00, always below sentence median: *in the sentence, we go from low-frequency to still low-frequency but higher than our synonyms' frequency*
+* streamplot: the convergence front is nearly vertical, meaning the sentence-relative feature is not very important: *words are attracted towards to a value way above h0 pretty much independently of the frequency relative to the sentence*
 
 **Age of Acquisition**
 * globally
@@ -58,6 +59,10 @@ We look at this per-feature, concentrating only on the features we detail in the
 * in sentence
   * extreme quartiles, esp. high values, are more susceptible: *words learned late comparatively to the sentence are more susceptible*
   * same uniform negative bias w.r.t. h0 and h00, except high values: *we go for words learned earlier than synonyms, but still at or above sentence median*
+* streamplot: the convergence front seems to have two regimes:
+  * for words above sentence median, being further away from the median lowers the attraction point
+  * for words below sentence median, only the absolute age-of-acquisition counts
+  * so *words are attracted to a value way below h0, and that attraction points goes even lower if the word is way above sentence-median*
 
 **Clustering** (This is more or less inverse polysemy: less clustering means the word's meanings are unrelated; more clustering means the word has either fewer meanings, or more closely related meanings.)
 * globally
@@ -65,23 +70,26 @@ We look at this per-feature, concentrating only on the features we detail in the
   * no bias w.r.t. to h00, negative bias w.r.t. h0 for low values: *we stay as polysemous as our synonyms*
 * in sentence
   * extreme quartiles are way more susceptible: *very polysemic or very non-polysemic words are more susceptible*
-  * no bias w.r.t. h00, negative bias w.r.t h0, always above sentence median: *we stay as polysemous as our synonyms, and this is above sentence median*
+  * no bias w.r.t. h00, negative bias w.r.t h0, always above sentence median: *we stay as polysemous as our synonyms, and this is less than sentence median*
+* streamplot: opposite to frequency, the front seems nearly horizontal, i.e. the absolute clustering value is not very important: *words are attracted to something slightly less polysemic than sentence median, and their absolute value modulates this only slightly (being more polysemic slightly strengthens the attraction to less polysemic)*
 
-**# letters**
+**#letters**
 * globally
   * all quartiles are treated equally
   * clear negative bias w.r.t. h00 (not so much h0), except for high values (it stays in synonyms of long words): *we go for shorter words than our synonyms, except when we have a very long word*
 * in sentence
   * extreme quartiles are way more susceptible: *words with very few letters and very many letters w.r.t. sentence are more substituted*
   * clear negative bias w.r.t. h00 (except high values again), but way over sentence average: *except when we have a very long word, we go for shorter word than our synonyms, although still above sentence median*
+* streamplot: the attraction front seems to go along a regular negative slope, meaning both relative and absolute feature values are important; in fact *the two measures seem to have similar behaviours, going towards a value above sentence median but below h0*
 
-**# synonyms**
+**#synonyms**
 * globally
   * low quartile slightly more substituted: *words with fewer synonyms are more substituted*
   * no real bias w.r.t. h0, negative bias w.r.t. h00 for high values: *we go for words with a bit less synonyms than our synonyms have, but more in line with global average*
 * in sentence
   * extreme quartiles are more susceptible: *in a sentence, the words with very few or very many synonyms are more susceptible (so outliers, in a way)*
-  * slight negative bias w.r.t. h00 (esp. high values), but globally in line with h0; generally, doesn't go very far from sentence average
+  * slight negative bias w.r.t. h00 (esp. high values), but globally in line with h0; generally, doesn't go very far from sentence median
+* streamplot: similar to #letters, *both global and relative measures seem to have the same behaviour in attracting towards h0 and sentence median*
 
 **Orthographical neighbourhood density** (Note that we try to filter out small orthographical changes from substitutions, which clearly biases this feature)
 * globally
@@ -90,9 +98,12 @@ We look at this per-feature, concentrating only on the features we detail in the
 * in sentence
   * lower and very high values are more susceptible
   * slight positive bias w.r.t. h0, not h00, except for low values (which are the words with many letters), and always below sentence median: *we go for words less dense than the sentence, but slightly above global average*
+* streamplot: the convergence front is nearly vertical, meaning sentence-relative feature is not very important: *words are attracted towards a density slightly above h0, independently of the sentence they are in*
 
 ## Concluding remarks
 
 The effects across features all seem pretty coherent, in particular for features that we know correlate a lot.
+
+Streamplots, when the data is spread out enough, show us the behaviour for all values of the (abolute, relative) space, and let us compare the roles of each in the direction of attraction. Two features stand out as being nearly independent from the surrounding sentence: frequency and orthographical neighbourhood density (also some parts of age of acquisition). Age of Acquisition, #letters and #synonyms are mostly affected equally by the absolute and relative values. Polysemy on the other hand (clustering), is much more affected by sentence-relative values than global values, which points to a different level of processing (i.e., meaning itself, which defines itself relative to the sentence).
 
 When rewriting parts of the paper we can articulate that with the existing literature (see issues [#18](https://github.com/wehlutyk/brainscopypaste-paper/issues/18) and [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14) for that).
