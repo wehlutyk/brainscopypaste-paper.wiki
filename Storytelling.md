@@ -39,9 +39,13 @@ Modulo confidence intervals, it seems that not much happens in this graph: conju
 
 ![Absolute-relative streamplots](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_streams.png)
 
+But **careful!** The streamplots are highly unreliable, as you can see by looking at another variant of them (computed with interpolation instead of binning, to deal with missing values):
+
+![Absolute-relative streamplots with interpolation](https://github.com/wehlutyk/brainscopypaste/blob/interpolating-streamplots/data/figures/all-feature_streams.png)
+
 ## Actual storytelling
 
-We look at this per-feature, concentrating only on the features we detail in the paper (the other features are highly correlated to one of these, and go in an annex). We look at the effect on absolute features, then relative features, then the combined streamplot which show the interaction of effects:
+We look at this per-feature, concentrating only on the features we detail in the paper (the other features are highly correlated to one of these, and go in an annex). We look at the effect on absolute and relative features, and add a comment from the combined streamplot which show the interaction of effects. **Note that the streamplot comments are unreliable due to the plots themselves being unreliable**.
 
 **Frequency**
 * globally
@@ -104,6 +108,10 @@ We look at this per-feature, concentrating only on the features we detail in the
 
 The effects across features all seem pretty coherent, in particular for features that we know correlate a lot.
 
+When rewriting parts of the paper we can articulate that with the existing literature (see issues [#18](https://github.com/wehlutyk/brainscopypaste-paper/issues/18) and [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14) for that).
+
+### About the streamplots
+
 Streamplots, when the data is spread out enough, show us the behaviour for all values of the (abolute, relative) space, and let us compare the roles of each in the direction of attraction. Two features stand out as being nearly independent from the surrounding sentence: frequency and orthographical neighbourhood density (also some parts of age of acquisition). Age of Acquisition, #letters and #synonyms are mostly affected equally by the absolute and relative values. Polysemy on the other hand (clustering), is much more affected by sentence-relative values than global values, which points to a different level of processing (i.e., meaning itself, which defines itself relative to the sentence).
 
-When rewriting parts of the paper we can articulate that with the existing literature (see issues [#18](https://github.com/wehlutyk/brainscopypaste-paper/issues/18) and [#14](https://github.com/wehlutyk/brainscopypaste-paper/issues/14) for that).
+Now, these plots change a lot when changing parameters just a little, because of the way missing data is reconstituted (as you can see with the alternative interpolation [instead of binning] method in the plots above). We'd do best not to take this insight into account.
