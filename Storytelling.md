@@ -13,7 +13,7 @@ Quick recap of categories (simplified from the [TreeTagger tag set](https://cour
 * `U`: interjection (*uuuhhhhh*)
 * `V`: verb
 
-Modulo confidence intervals, it seems that not much happens in this graph: conjunctions are less substituted and interjections are more substituted, but other than that the susceptibility to substitution stays between .13 and .17.
+It seems that not much happens in this graph: conjunctions are less substituted and interjections are more substituted, but other than that the susceptibility to substitution stays between .13 and .17, and most importantly the confidence intervals are huge everywhere.
 
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
