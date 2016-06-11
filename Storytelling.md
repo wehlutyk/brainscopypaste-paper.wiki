@@ -3,15 +3,21 @@
 ![POS susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-pos_susceptibilities.png)
 
 Quick recap of categories (simplified from the [TreeTagger tag set](https://courses.washington.edu/hypertxt/csar-v02/penntable.html)):
-* `C`: coordinating conjunction (could also be cardinal number, but those are filtered from the substitutions)
 * `J`: adjective
-* `M`: modal (*could*, *will*)
 * `N`: noun
-* `P`: possessive ending (*friend's*) or pronoun
 * `R`: adverb
+* `V`: verb
+
+The stopword-like categories which are grouped into one are:
+* `C`: coordinating conjunction (could also be cardinal number, but those are filtered from the substitutions)
+* `F`: foreign word
+* `I`: preposition/subordinating conjunction (*in*, *of*), complementizer (*that*)
+* `M`: modal (*could*, *will*)
+* `P`: possessive ending (*friend's*) or pronoun
 * `S`: punctuation or symbol
 * `U`: interjection (*uuuhhhhh*)
-* `V`: verb
+
+These are not all stopwords, but a great portion of them are. This is why they appear so little in the analysis which filters them out (`n_substituted` and `n_appeared`).
 
 It seems there some effect of POS in this graph, notably verbs less substituted than nouns (pending statistical tests for this, but I'd wager it's the only significative difference).
 
