@@ -13,7 +13,7 @@ Quick recap of categories (simplified from the [TreeTagger tag set](https://cour
 * `U`: interjection (*uuuhhhhh*)
 * `V`: verb
 
-It seems that not much happens in this graph: conjunctions are less substituted and interjections are more substituted, but other than that the susceptibility to substitution stays between .13 and .17, and most importantly the confidence intervals are huge everywhere.
+It seems there some effect of POS in this graph, notably verbs less substituted than nouns (pending statistical tests for this, but I'd wager it's the only significative difference).
 
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
