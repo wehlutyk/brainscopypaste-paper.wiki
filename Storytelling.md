@@ -19,7 +19,7 @@ The stopword-like categories which are grouped into one are:
 
 These are not all stopwords, but a great portion of them are. This is why they appear so little in the analysis which filters them out (`n_substituted` and `n_appeared`).
 
-It seems there some effect of POS in this graph, notably verbs less substituted than nouns (pending statistical tests for this, but I'd wager it's the only significative difference).
+It seems there is some effect of POS in this graph, notably verbs less substituted than nouns (pending statistical tests for this, but I'd wager it's the only significative difference).
 
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
