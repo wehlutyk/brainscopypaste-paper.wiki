@@ -19,7 +19,7 @@ The stopword-like categories which are grouped into one are:
 
 These are not all stopwords, but a great portion of them are. This is why they appear so little in the analysis which filters them out (`n_substituted` and `n_appeared`).
 
-It seems there is some effect of POS in this graph, notably verbs less substituted than nouns (pending statistical tests for this, but I'd wager it's the only significative difference).
+This graph shows a significant effect of POS (confirmed by a Goodman-based goodness-of-fit test, p < .05), notably verbs are less substituted than nouns (compared to their reference appearance rates). As explained in the [POS section of the notebook on susceptibility](http://nbviewer.jupyter.org/github/wehlutyk/brainscopypaste/blob/master/notebooks/susceptibility.ipynb#3-On-which-POS-tags-do-substitutions-fall?), this is the only statistically significant difference we can infer from these values without developing home-grown tests (which I will do if explicitly asked to, but not otherwise, since it's not the focus of the paper).
 
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
