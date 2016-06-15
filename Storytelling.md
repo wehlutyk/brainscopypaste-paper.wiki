@@ -21,6 +21,10 @@ These are not all stopwords, but a great portion of them are. This is why they a
 
 This graph shows a significant effect of POS (confirmed by a Goodman-based goodness-of-fit test, p < .05), notably verbs are less substituted than nouns (compared to their reference appearance rates). As explained in the [POS section of the notebook on susceptibility](http://nbviewer.jupyter.org/github/wehlutyk/brainscopypaste/blob/master/notebooks/susceptibility.ipynb#3-On-which-POS-tags-do-substitutions-fall?), this is the only statistically significant difference we can infer from these values without developing home-grown tests (which I will do if explicitly asked to, but not otherwise, since it's not the focus of the paper).
 
+The effect of POS is visible with all substitution models, but the pairwise differences between POSes is not very stable. In 8/16 models, nouns are more substituted than verbs (which doesn't mean it's not the case in the other models, but we just don't have a ready-made significance test to assess it). Some other effects appear but are very dependent on the model used.
+
+All in all, there seems to be a slight POS effect, but nothing we can build an analysis on top of, as the detailed behaviour depends on the substitution model used.
+
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
 ## Feature graphs
