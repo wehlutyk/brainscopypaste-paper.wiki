@@ -23,7 +23,7 @@ This graph shows a significant effect of POS (confirmed by a Goodman-based goodn
 
 The effect of POS is visible with all substitution models, and the pairwise differences between POSes is mostly stable, though with some fluctuations: in 13/16 models, nouns are more substituted than adverbs and stopword-likes (which doesn't mean it's not the case in the other models, but we just don't have a ready-made significance test to assess it), in 1 model it's only nouns more substituted than stopword-likes, and in 2/16 models we only know adverbs and stopword-likes are less substituted than their appearance rates.
 
-All in all, there seems to be a slight POS effect, but nothing we can build an analysis on top of, as the detailed behaviour depends on the substitution model used.
+All in all, POS does have an effect on substitutions, with nouns more substituted than adverbs or stopwords.
 
 **Note:** the accuracy of tagging could be hand-evaluated on a small sample.
 
