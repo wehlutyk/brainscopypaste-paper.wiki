@@ -93,10 +93,10 @@ We look at this per-feature, concentrating only on the features we detail in the
 
 **Clustering** (This is more or less inverse polysemy: less clustering means the word's meanings are unrelated; more clustering means the word has either fewer meanings, or more closely related meanings.)
 * global
-  * all quartiles are treated equally
+  * all quartiles are treated equally; in 10/16 models high values are less substituted than low values
   * no bias w.r.t. to h00 (very little for middle-clustering), negative bias w.r.t. h0 esp. for low values: *we stay as polysemous as our synonyms*
 * sentence-relative
-  * all values are treated equally, no bias
+  * all values are treated equally, no bias; however in 12/16 models high values are less substituted than low values
   * no bias w.r.t. h00, slight negative bias w.r.t h0, always above sentence median: *we stay as polysemous as our synonyms, and this is less than sentence median*
 * in-sentence: all values treated equally
 
