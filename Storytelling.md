@@ -59,7 +59,7 @@ All in all, POS does have an effect on substitutions, with stopwords being less 
 
 ![Sentence-relative susceptibilities in quantiles](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-sentencequantiles.png)
 
-### 6 Absolute-relative streamplots
+### 6 Global-relative streamplots
 
 ![Absolute-relative streamplots](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-feature_streams.png)
 
@@ -125,6 +125,7 @@ We look at this per-feature, concentrating only on the features we detail in the
 * sentence-relative
   * lower values slightly more substituted
   * slight positive bias w.r.t. h0 for high values, slight negative bias w.r.t. h00 for low values (which are the words with many letters), and always below sentence median: *we go for words less dense than the sentence, but slightly above global average*
+* in-sentence: low values slightly more substituted
 
 ## Concluding remarks
 
@@ -136,4 +137,4 @@ When rewriting parts of the paper we can articulate that with the existing liter
 
 Streamplots, when the data is spread out enough, show us the behaviour for all values of the (abolute, relative) space, and let us compare the roles of each in the direction of attraction. Two features stand out as being nearly independent from the surrounding sentence: frequency and orthographical neighbourhood density (also some parts of age of acquisition). Age of Acquisition, #letters and #synonyms are mostly affected equally by the absolute and relative values. Polysemy on the other hand (clustering), is much more affected by sentence-relative values than global values, which points to a different level of processing (i.e., meaning itself, which defines itself relative to the sentence).
 
-Now, these plots change a lot when changing parameters just a little, because of the way missing data is reconstituted (as you can see with the alternative interpolation -- instead of binning -- method [in the plots above](#5-absolute-relative-streamplots)). We'd do best not to take this insight into account.
+Now, these plots change a lot when changing parameters just a little, because of the way missing data is reconstituted (as you can see with the alternative interpolation -- instead of binning -- method [in the plots above](#6-global-relative-streamplots)). We'd do best not to take this insight into account.
