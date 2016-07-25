@@ -49,7 +49,7 @@ All in all, POS does have an effect on substitutions, with stopwords being less 
 
 ### 4 Sentence-relative value variations
 
-![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-fixedbins_sentencerelpng)
+![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-fixedbins_sentencerel.png)
 
 ![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-quantilebins_sentencerel.png)
 
