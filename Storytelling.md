@@ -1,6 +1,6 @@
 ## Preliminary on POS effects
 
-![POS susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-pos_susceptibilities.png)
+![POS susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-susceptibilities-pos.png)
 
 Quick recap of categories (simplified from the [TreeTagger tag set](https://courses.washington.edu/hypertxt/csar-v02/penntable.html)):
 * `J`: adjective
@@ -29,29 +29,43 @@ All in all, POS does have an effect on substitutions, with nouns more substitute
 
 ## Feature graphs
 
-### 1 Absolute fractile susceptibilities
+### 1 Global value susceptibilities
 
-![Global fractile susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-fractile_susceptibilities-absolute.png)
+![Global susceptibilities in fixed bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-fixedbins_global.png)
 
-### 2 Absolute feature variations
+![Global susceptibilities in quantile bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-quantilebins_global.png)
 
-![Absolute feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_variations-absolute.png)
+### 2 Global value variations
 
-### 3 Sentence-relative fractile susceptibilities
+![Global variations in fixed bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-fixedbins_global.png)
 
-![Sentence-relative fractile susceptibilities](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-fractile_susceptibilities-relative.png)
+![Global variations in quantile bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-quantilebins_global.png)
 
-### 4 Sentence-relative feature variations
+### 3 Sentence-relative value susceptibilities
 
-![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_variations-relative.png)
+![Sentence-relative susceptibilities in bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-fixedbins_sentencerel.png)
 
-### 5 Absolute-relative streamplots
+![Sentence-relative susceptibilities in quantiles](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-quantilebins_sentencerel.png)
 
-![Absolute-relative streamplots](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/all-feature_streams.png)
+### 4 Sentence-relative value variations
+
+![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-fixedbins_sentencerelpng)
+
+![Sentence-relative feature variations](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-variations-quantilebins_sentencerel.png)
+
+### 5 In-sentence variations
+
+![Sentence-relative susceptibilities in bins](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-sentencebins.png)
+
+![Sentence-relative susceptibilities in quantiles](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-susceptibilities-sentencequantiles.png)
+
+### 6 Absolute-relative streamplots
+
+![Absolute-relative streamplots](https://github.com/wehlutyk/brainscopypaste/raw/master/data/figures/paper-feature_streams.png)
 
 But **careful!** The streamplots are highly unreliable, as you can see by looking at another variant of them (computed with interpolation instead of binning, to deal with missing values):
 
-![Absolute-relative streamplots with interpolation](https://github.com/wehlutyk/brainscopypaste/blob/interpolating-streamplots/data/figures/all-feature_streams.png)
+![Absolute-relative streamplots with interpolation](https://github.com/wehlutyk/brainscopypaste/blob/interpolating-streamplots/data/figures/paper-feature_streams.png)
 
 ## Actual storytelling
 
