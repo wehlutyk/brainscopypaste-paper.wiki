@@ -21,7 +21,7 @@ These are not all stopwords, but a great portion of them are. This is why they a
 
 This graph shows a significant effect of POS (confirmed by a Goodman-based goodness-of-fit test, p < .05), notably stopword-likes are less substituted than their reference appearance rates. As explained in the [POS section of the notebook on susceptibility](https://nbviewer.jupyter.org/github/wehlutyk/brainscopypaste/blob/master/notebooks/susceptibility.ipynb#2-On-POS), this is the only statistically significant difference we can infer from these values without developing home-grown tests (which I will do if explicitly asked to, but not otherwise, since it's not the focus of the paper).
 
-The effect of POS is visible with all substitution models, and the individual differences between POSes fluctuate somewhat between models: stopword-likes are less substituted than their reference appearance rates in all models, advers in 13/16 models, and nouns are more substituted than stopword-likes in 1 model out of 16 (which doesn't mean it's not the case in the other models, but we just don't have a ready-made significance test to assess it).
+The effect of POS is visible with all substitution models, and the individual differences between POSes fluctuate somewhat between models: stopword-likes are less substituted than their reference appearance rates in all models, adverbs in 13/16 models, and nouns are more substituted than stopword-likes in 1 model out of 16 (which doesn't mean it's not the case in the other models, but we just don't have a ready-made significance test to assess it).
 
 All in all, POS does have an effect on substitutions, with stopwords being less substituted than the rest.
 
